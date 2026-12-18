@@ -11,6 +11,7 @@ const app = express();
 app.use(cors());
 app.use(express.json());
 
+app.use('/rescates', rescateRoutes);
 app.use('/api/rescates', rescateRoutes);
 
 app.get('/', (req, res) => {
